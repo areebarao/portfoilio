@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Areeba Shahid — Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Areeba Shahid — Software Engineering student, Database Specialist, and Aspiring Software Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Smooth Entrance Curtain -->
+  <div class="entrance-curtain" id="entranceCurtain" aria-hidden="true">
+    <div class="curtain-inner">
+      <div class="curtain-monogram">AS</div>
+      <div class="curtain-bar"><span></span></div>
+      <p class="curtain-label">Areeba Shahid</p>
+    </div>
+  </div>
+
+  <!-- Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-dot"></span>
+        <span>Areeba<span class="accent">.dev</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge hero-anim" style="--delay: 0.1s">
+            <span class="pulse-dot"></span>
+            <span>Available for Software Development &amp; Database Roles</span>
+          </div>
+
+          <h1 class="hero-title hero-anim" style="--delay: 0.2s">
+            Hi, I'm <span class="gradient-text">Areeba Shahid</span>
+          </h1>
+
+          <div class="hero-role hero-anim" style="--delay: 0.3s">
+            <span class="role-prefix">&gt;_</span>
+            <span id="typedRole" class="typed-text"></span>
+            <span class="cursor">|</span>
+          </div>
+
+          <p class="hero-description hero-anim" style="--delay: 0.4s">
+            Motivated Software Engineering student at <strong>The Islamia University of Bahawalpur</strong>,
+            building useful applications and strengthening skills in software development,
+            database management, and problem-solving.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--delay: 0.5s">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Get In Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-meta hero-anim" style="--delay: 0.6s">
+            <a href="https://github.com/areebrao" target="_blank" rel="noopener noreferrer" class="meta-pill">
+              <i class="fa-brands fa-github"></i>
+              <span>github.com/areebrao</span>
+            </a>
+            <span class="meta-pill">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Haroonabad, Pakistan</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--delay: 0.35s">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-frame">
+              <img
+                src="profile.jpg"
+                alt="Areeba Shahid"
+                class="profile-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <div class="avatar-placeholder" style="display: none;">
+                <span>AS</span>
+              </div>
+              <div class="profile-ring"></div>
+            </div>
+            <div class="profile-info">
+              <h3>Areeba Shahid</h3>
+              <p>Aspiring Software Developer</p>
+              <div class="profile-tags">
+                <span>BS Software Eng.</span>
+                <span>SQL</span>
+                <span>Web Dev</span>
+              </div>
+            </div>
+            <div class="floating-stat stat-top">
+              <i class="fa-solid fa-database"></i>
+              <div>
+                <strong>Database Specialist</strong>
+                <span>Rizisoft Company</span>
+              </div>
+            </div>
+            <div class="floating-stat stat-bottom">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <strong>5th Semester</strong>
+                <span>Class of 2028</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Career Objective &amp; <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <div class="card-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3>Career Objective</h3>
+            <p>
+              Motivated Software Engineering student seeking to become a software developer.
+              Interested in building useful applications and strengthening skills in software
+              development, database management, and problem-solving.
+            </p>
+            <div class="languages-row">
+              <span class="lang-label">Languages:</span>
+              <span class="lang-badge">Urdu</span>
+              <span class="lang-badge">English</span>
+            </div>
+          </div>
+
+          <div class="glass-card edu-card reveal" style="--stagger: 1">
+            <div class="card-icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-badge">5th Semester</span>
+              <span class="edu-year">Expected Graduation: 2028</span>
+            </div>
+            <h3>BS Software Engineering</h3>
+            <p class="edu-uni">The Islamia University of Bahawalpur</p>
+            <div class="cert-box">
+              <i class="fa-solid fa-certificate"></i>
+              <div>
+                <strong>Certification</strong>
+                <span>Software Testing Certificate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Experience</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot active"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="status-badge current">Current Project</span>
+                  <h3>Database Specialist</h3>
+                  <p class="company"><i class="fa-solid fa-building"></i> Rizisoft Company</p>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Currently working on a project at Rizisoft Company in a database specialist role,
+                managing SQL databases, structuring data, and supporting application reliability.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="--stagger: 1">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="status-badge">Completed</span>
+                  <h3>Software Testing Intern</h3>
+                  <p class="company"><i class="fa-solid fa-building"></i> Rizisoft Company</p>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed a software testing internship at Rizisoft Company, gaining hands-on
+                experience in quality assurance, test execution, and identifying software defects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Capabilities</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Database Management (SQL)</h3>
+            <p>Designing schemas, writing queries, and managing relational data.</p>
+          </div>
+
+          <div class="glass-card skill-card reveal" style="--stagger: 1">
+            <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Software Engineering</h3>
+            <p>Applying structured engineering principles to build reliable software.</p>
+          </div>
+
+          <div class="glass-card skill-card reveal" style="--stagger: 2">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, branching workflows, and collaborative code hosting.</p>
+          </div>
+
+          <div class="glass-card skill-card reveal" style="--stagger: 3">
+            <div class="skill-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+            <h3>Problem Solving</h3>
+            <p>Breaking down complex requirements into clean, logical solutions.</p>
+          </div>
+
+          <div class="glass-card skill-card reveal" style="--stagger: 4">
+            <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Static Web Application Development</h3>
+            <p>Crafting responsive, modern web interfaces with HTML, CSS, and JavaScript.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Portfolio</span>
+          <h2 class="section-title">Academic &amp; Personal <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass-card project-card reveal">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <i class="fa-solid fa-wifi project-icon"></i>
+            </div>
+            <h3>Wi-Fi Management System</h3>
+            <p>A management system designed to organize and streamline Wi-Fi network access, user records, and connectivity administration.</p>
+            <div class="project-tags">
+              <span>System Design</span>
+              <span>Database</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" style="--stagger: 1">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <i class="fa-solid fa-briefcase project-icon"></i>
+            </div>
+            <h3>Online Job Portal</h3>
+            <p>A web platform connecting job seekers and employers with structured listings, applications, and search workflows.</p>
+            <div class="project-tags">
+              <span>Web App</span>
+              <span>SQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" style="--stagger: 2">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <i class="fa-solid fa-arrows-rotate project-icon"></i>
+            </div>
+            <h3>Skill Swap Application</h3>
+            <p>An interactive application enabling users to exchange skills, connect with peers, and learn collaboratively.</p>
+            <div class="project-tags">
+              <span>Application</span>
+              <span>Problem Solving</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" style="--stagger: 3">
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <i class="fa-brands fa-instagram project-icon"></i>
+            </div>
+            <h3>Instagram Clone</h3>
+            <p>A social media interface clone featuring clean feeds, profile layouts, and modern responsive styling.</p>
+            <div class="project-tags">
+              <span>UI/UX</span>
+              <span>Web Dev</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" style="--stagger: 4">
+            <div class="project-top">
+              <span class="project-num">05</span>
+              <i class="fa-solid fa-sparkles project-icon"></i>
+            </div>
+            <h3>Beauty Website</h3>
+            <p>A stylish static web application showcasing beauty products and services with an elegant visual layout.</p>
+            <div class="project-tags">
+              <span>Static Web</span>
+              <span>Frontend</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" style="--stagger: 5">
+            <div class="project-top">
+              <span class="project-num">06</span>
+              <i class="fa-solid fa-play-circle project-icon"></i>
+            </div>
+            <h3>Streaming Application</h3>
+            <p>A media streaming application interface focused on smooth content browsing and user-friendly navigation.</p>
+            <div class="project-tags">
+              <span>Application</span>
+              <span>UI Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="section-tag">05 / Connect</span>
+            <h2 class="section-title">Let's Build Something <span class="gradient-text">Together</span></h2>
+            <p>
+              I'm always open to discussing software development opportunities, database projects,
+              or collaborating on new ideas. Feel free to reach out!
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <a href="mailto:shahidareeba40@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <strong>shahidareeba40@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:03176127454" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <strong>03176127454</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/areebrao" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <strong>github.com/areebrao</strong>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <strong>Haroonabad, Pakistan</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Areeba Shahid. Crafted with passion.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
